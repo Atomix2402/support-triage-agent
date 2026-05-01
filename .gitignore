@@ -6,3 +6,8 @@ chroma_db/
 outputs/*.csv
 *.egg-info/
 .DS_Store
+temp.py
+*.zip
+.vscode/
+data/corpus/
+chroma_db/
